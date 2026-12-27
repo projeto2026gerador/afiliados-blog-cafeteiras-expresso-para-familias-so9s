@@ -2,7 +2,7 @@
 title: "Alternativas a Cafeteiras Expresso para Famílias: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Cafeteiras Expresso para Famílias: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-27"
-heroImage: "/images/alternativas-a-cafeteiras-expresso-para-familias-opcoes-economicas-que-surpreend.jpg"
+heroImage: "https://images.pexels.com/photos/29887373/pexels-photo-29887373.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "alternativas economicas"

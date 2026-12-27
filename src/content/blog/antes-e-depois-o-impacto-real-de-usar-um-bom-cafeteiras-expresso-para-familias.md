@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Cafeteiras Expresso para Famílias"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Cafeteiras Expresso para Famílias"
 pubDate: "2026-12-27"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-cafeteiras-expresso-para-familias.jpg"
+heroImage: "https://images.pexels.com/photos/38600536/pexels-photo-38600536.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira"
   - "expresso"

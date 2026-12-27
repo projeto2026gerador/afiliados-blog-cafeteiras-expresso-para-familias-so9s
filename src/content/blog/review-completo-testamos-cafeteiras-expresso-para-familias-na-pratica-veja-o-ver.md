@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Cafeteiras Expresso para Famílias na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Cafeteiras Expresso para Famílias na Prática — Veja o Veredito"
 pubDate: "2026-12-27"
-heroImage: "/images/review-completo-testamos-cafeteiras-expresso-para-familias-na-pratica-veja-o-ver.jpg"
+heroImage: "https://images.pexels.com/photos/36040629/pexels-photo-36040629.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Família"

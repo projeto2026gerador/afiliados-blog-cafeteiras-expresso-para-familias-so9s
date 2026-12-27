@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual Cafeteiras Expresso para Famílias Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual Cafeteiras Expresso para Famílias Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-27"
-heroImage: "/images/veredito-final-qual-cafeteiras-expresso-para-familias-vale-mais-a-pena-comprar-h.jpg"
+heroImage: "https://images.pexels.com/photos/5825390/pexels-photo-5825390.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "máquina de café para casa"

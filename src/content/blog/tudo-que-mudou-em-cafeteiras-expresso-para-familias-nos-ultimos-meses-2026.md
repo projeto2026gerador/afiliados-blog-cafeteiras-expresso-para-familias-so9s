@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Cafeteiras Expresso para Famílias Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Cafeteiras Expresso para Famílias Nos Últimos Meses [2026]"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-que-mudou-em-cafeteiras-expresso-para-familias-nos-ultimos-meses-2026.jpg"
+heroImage: "https://images.pexels.com/photos/10078423/pexels-photo-10078423.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafetera expresso"
   - "família"

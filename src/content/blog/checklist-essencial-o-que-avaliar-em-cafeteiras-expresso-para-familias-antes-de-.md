@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Cafeteiras Expresso para Famílias Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Cafeteiras Expresso para Famílias Antes de Fechar Pedido"
 pubDate: "2026-12-27"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-cafeteiras-expresso-para-familias-antes-de-.jpg"
+heroImage: "https://images.pexels.com/photos/12090811/pexels-photo-12090811.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "família"

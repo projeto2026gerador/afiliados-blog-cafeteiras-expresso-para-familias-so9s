@@ -2,7 +2,7 @@
 title: "Como Escolher Cafeteiras Expresso para Famílias Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Descubra como escolher a cafeteira expresso perfeita para sua família sem comprometer seu orçamento. Veja dicas e comparações detalhadas em nosso guia completo."
 pubDate: "2026-12-27"
-heroImage: "/images/como-escolher-cafeteiras-expresso-para-familias-sem-jogar-dinheiro-fora-passo-a-.jpg"
+heroImage: "https://images.pexels.com/photos/302894/pexels-photo-302894.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "café"
   - "máquina de expresso"

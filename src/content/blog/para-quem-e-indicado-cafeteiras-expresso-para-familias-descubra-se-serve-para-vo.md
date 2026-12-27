@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Cafeteiras Expresso para Famílias? Descubra se Serve para Você"
 description: "Para Quem É Indicado Cafeteiras Expresso para Famílias? Descubra se Serve para Você"
 pubDate: "2026-12-27"
-heroImage: "/images/para-quem-e-indicado-cafeteiras-expresso-para-familias-descubra-se-serve-para-vo.jpg"
+heroImage: "https://images.pexels.com/photos/27677464/pexels-photo-27677464.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expressas"
   - "família"

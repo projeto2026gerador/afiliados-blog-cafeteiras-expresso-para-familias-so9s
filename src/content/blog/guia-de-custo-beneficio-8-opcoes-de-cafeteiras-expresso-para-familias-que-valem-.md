@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 8 Opções de Cafeteiras Expresso para Famílias Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 8 Opções de Cafeteiras Expresso para Famílias Que Valem Cada Centavo"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-custo-beneficio-8-opcoes-de-cafeteiras-expresso-para-familias-que-valem-.jpg"
+heroImage: "https://images.pexels.com/photos/13696013/pexels-photo-13696013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira Expresso"
   - "Espresso para Casa"

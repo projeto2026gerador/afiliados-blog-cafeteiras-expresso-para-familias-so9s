@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Cafeteiras Expresso para Famílias"
 description: "Descubra se as cafeteiras expresso para famílias são realmente eficientes ou apenas marketing. Saiba como escolher a melhor opção sem erros comuns."
 pubDate: "2026-12-27"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-cafeteiras-expresso-para-familias.jpg"
+heroImage: "https://images.pexels.com/photos/17462147/pexels-photo-17462147.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "café em casa"

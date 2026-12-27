@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Cafeteiras Expresso para Famílias em 2026?"
 description: "Descubra quando é uma boa ideia esperar por promoções antes de comprar cafeteiras expresso para famílias em 2026. Analisamos os prós e contras."
 pubDate: "2026-12-27"
-heroImage: "/images/vale-esperar-promocao-para-comprar-cafeteiras-expresso-para-familias-em-2026.jpg"
+heroImage: "https://images.pexels.com/photos/10078423/pexels-photo-10078423.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteras Expresso"
   - "Decoração de Cozinha"
