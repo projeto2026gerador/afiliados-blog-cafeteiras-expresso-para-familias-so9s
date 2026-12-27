@@ -2,7 +2,7 @@
 title: "Qual Marca de Cafeteiras Expresso para Famílias manutenção Tem Melhor Assistência e Garantia?"
 description: "Descubra as melhores marcas de cafeteiras expresso para famílias que prezam por assistência e garantia excepcionais. Compare opções e aprenda a tomar uma decisão informada."
 pubDate: "2026-12-27"
-heroImage: "/images/qual-marca-de-cafeteiras-expresso-para-familias-manutencao-tem-melhor-assistenci.jpg"
+heroImage: "https://images.pexels.com/photos/13735872/pexels-photo-13735872.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "manutenção"

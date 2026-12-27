@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Cafeteiras Expresso para Famílias manutenção Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Cafeteiras Expresso para Famílias manutenção Nos Últimos Meses [2026]"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-que-mudou-em-cafeteiras-expresso-para-familias-manutencao-nos-ultimos-meses.jpg"
+heroImage: "https://images.pexels.com/photos/24039580/pexels-photo-24039580.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso família 2026"
   - "café em casa"

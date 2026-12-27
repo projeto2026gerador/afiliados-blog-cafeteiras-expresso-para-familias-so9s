@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Cafeteiras Expresso para Famílias manutenção Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Cafeteiras Expresso para Famílias manutenção Bom e Barato Existe?"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-rapido-de-compra-cafeteiras-expresso-para-familias-manutencao-bom-e-barato-.jpg"
+heroImage: "https://images.pexels.com/photos/41303063/pexels-photo-41303063.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "compra inteligente"

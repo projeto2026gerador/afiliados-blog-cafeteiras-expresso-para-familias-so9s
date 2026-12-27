@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Cafeteiras Expresso para Famílias manutenção Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Cafeteiras Expresso para Famílias manutenção Depois de Poucos Meses?"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-tanta-gente-troca-de-cafeteiras-expresso-para-familias-manutencao-depois.jpg"
+heroImage: "https://images.pexels.com/photos/27638168/pexels-photo-27638168.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso para família"
   - "dicas de compra de café"

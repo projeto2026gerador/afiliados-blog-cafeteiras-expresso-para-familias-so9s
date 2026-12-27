@@ -2,7 +2,7 @@
 title: "Os 8 Melhores Modelos de Cafeteiras Expresso para Famílias manutenção com Ótimo Custo-Benefício"
 description: "Os 8 Melhores Modelos de Cafeteiras Expresso para Famílias manutenção com Ótimo Custo-Benefício"
 pubDate: "2026-12-27"
-heroImage: "/images/os-8-melhores-modelos-de-cafeteiras-expresso-para-familias-manutencao-com-otimo-.jpg"
+heroImage: "https://images.pexels.com/photos/31725399/pexels-photo-31725399.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "melhores produtos para família"

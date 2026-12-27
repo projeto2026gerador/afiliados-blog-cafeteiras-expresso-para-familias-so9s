@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Cafeteiras Expresso para Famílias manutenção"
 description: "Sinais Claros de que Está na Hora de Trocar Seu Cafeteiras Expresso para Famílias manutenção"
 pubDate: "2026-12-27"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-cafeteiras-expresso-para-familia.jpg"
+heroImage: "https://images.pexels.com/photos/14792398/pexels-photo-14792398.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Manutenção de Eletrodomésticos"

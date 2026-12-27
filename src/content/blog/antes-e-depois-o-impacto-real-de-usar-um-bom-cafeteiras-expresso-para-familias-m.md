@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Cafeteiras Expresso para Famílias manutenção"
 description: "Descubra como uma cafeteira expresso pode revolucionar o seu dia a dia e transformar a rotina de sua família com café deliciosamente aromático."
 pubDate: "2026-12-27"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-cafeteiras-expresso-para-familias-m.jpg"
+heroImage: "https://images.pexels.com/photos/13696018/pexels-photo-13696018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "café de qualidade"

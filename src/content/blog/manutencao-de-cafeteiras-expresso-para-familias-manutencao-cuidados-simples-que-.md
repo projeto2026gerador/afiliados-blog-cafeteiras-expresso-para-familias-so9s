@@ -2,7 +2,7 @@
 title: "Manutenção de Cafeteiras Expresso para Famílias manutenção: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Cafeteiras Expresso para Famílias manutenção: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-27"
-heroImage: "/images/manutencao-de-cafeteiras-expresso-para-familias-manutencao-cuidados-simples-que-.jpg"
+heroImage: "https://images.pexels.com/photos/32588551/pexels-photo-32588551.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira expresso"
   - "Manutenção doméstica"

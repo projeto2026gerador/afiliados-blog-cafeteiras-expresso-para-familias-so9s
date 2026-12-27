@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Cafeteiras Expresso para Famílias manutenção em 2026?"
 description: "Vale Esperar Promoção para Comprar Cafeteiras Expresso para Famílias manutenção em 2026?"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-esperar-promocao-para-comprar-cafeteiras-expresso-para-familias-manutencao-.jpg"
+heroImage: "https://images.pexels.com/photos/34337584/pexels-photo-34337584.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "comprar agora vs esperar 2026"

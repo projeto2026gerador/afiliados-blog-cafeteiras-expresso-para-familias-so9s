@@ -2,7 +2,7 @@
 title: "Como Escolher Cafeteiras Expresso para Famílias manutenção Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Cafeteiras Expresso para Famílias manutenção Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-27"
-heroImage: "/images/como-escolher-cafeteiras-expresso-para-familias-manutencao-sem-jogar-dinheiro-fo.jpg"
+heroImage: "https://images.pexels.com/photos/30298102/pexels-photo-30298102.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "escolher café"

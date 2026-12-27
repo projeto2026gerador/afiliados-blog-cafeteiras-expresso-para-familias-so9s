@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Cafeteiras Expresso para Famílias manutenção: 6 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Cafeteiras Expresso para Famílias manutenção: 6 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-27"
-heroImage: "/images/cuidado-antes-de-comprar-cafeteiras-expresso-para-familias-manutencao-6-erros-qu.jpg"
+heroImage: "https://images.pexels.com/photos/13735837/pexels-photo-13735837.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Manutenção Cafeiteira"

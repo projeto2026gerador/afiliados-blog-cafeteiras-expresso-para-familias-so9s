@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Cafeteiras Expresso para Famílias manutenção: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Cafeteiras Expresso para Famílias manutenção: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-de-cafeteiras-expresso-para-familias-manutencao-o-que-ninguem-te.jpg"
+heroImage: "https://images.pexels.com/photos/5825390/pexels-photo-5825390.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "família"
