@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Cafeteiras Expresso para Famílias comparativos que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Cafeteiras Expresso para Famílias comparativos que Você Precisa Saber"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-cafeteiras-expresso-para-familias-comparativos-que-voce-p.jpg"
+heroImage: "https://images.pexels.com/photos/7259380/pexels-photo-7259380.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "café espresso"

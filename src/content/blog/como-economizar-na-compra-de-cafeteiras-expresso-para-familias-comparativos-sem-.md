@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Cafeteiras Expresso para Famílias comparativos Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Cafeteiras Expresso para Famílias comparativos Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-27"
-heroImage: "/images/como-economizar-na-compra-de-cafeteiras-expresso-para-familias-comparativos-sem-.jpg"
+heroImage: "https://images.pexels.com/photos/13735915/pexels-photo-13735915.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Economia em Compras"

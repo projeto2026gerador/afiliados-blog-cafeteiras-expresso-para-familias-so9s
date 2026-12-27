@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Cafeteiras Expresso para Famílias comparativos"
 description: "Descubra os sinais claros que indicam quando é hora de trocar sua cafeteira expresso para famílias e conheça as melhores opções do mercado."
 pubDate: "2026-12-27"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-cafeteiras-expresso-para-familia.jpg"
+heroImage: "https://images.pexels.com/photos/17462147/pexels-photo-17462147.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "café familiar"

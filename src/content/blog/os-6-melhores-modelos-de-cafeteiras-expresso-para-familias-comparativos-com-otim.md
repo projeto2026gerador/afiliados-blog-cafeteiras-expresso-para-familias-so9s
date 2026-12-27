@@ -2,7 +2,7 @@
 title: "Os 6 Melhores Modelos de Cafeteiras Expresso para Famílias comparativos com Ótimo Custo-Benefício"
 description: "Os 6 Melhores Modelos de Cafeteiras Expresso para Famílias comparativos com Ótimo Custo-Benefício"
 pubDate: "2026-12-27"
-heroImage: "/images/os-6-melhores-modelos-de-cafeteiras-expresso-para-familias-comparativos-com-otim.jpg"
+heroImage: "https://images.pexels.com/photos/34337584/pexels-photo-34337584.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "modelos de cafeteiras"

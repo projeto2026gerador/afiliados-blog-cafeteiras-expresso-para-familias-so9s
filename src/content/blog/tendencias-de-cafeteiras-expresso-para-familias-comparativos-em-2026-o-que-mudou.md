@@ -2,7 +2,7 @@
 title: "Tendências de Cafeteiras Expresso para Famílias comparativos em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Cafeteiras Expresso para Famílias comparativos em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-27"
-heroImage: "/images/tendencias-de-cafeteiras-expresso-para-familias-comparativos-em-2026-o-que-mudou.jpg"
+heroImage: "https://images.pexels.com/photos/36990038/pexels-photo-36990038.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso 2026"
   - "Cafeteria Automática Manuale"

@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Cafeteiras Expresso para Famílias comparativos Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Cafeteiras Expresso para Famílias comparativos Nos Últimos Meses [2026]"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-que-mudou-em-cafeteiras-expresso-para-familias-comparativos-nos-ultimos-mes.jpg"
+heroImage: "https://images.pexels.com/photos/36990038/pexels-photo-36990038.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Família 2026"
   - "Inovações Tecnológicas Cafe Matinal"

@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Cafeteiras Expresso para Famílias comparativos para Quem Tem Pressa"
 description: "Manual Descomplicado de Cafeteiras Expresso para Famílias comparativos para Quem Tem Pressa"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-descomplicado-de-cafeteiras-expresso-para-familias-comparativos-para-quem.jpg"
+heroImage: "https://images.pexels.com/photos/36680017/pexels-photo-36680017.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Compra Inteligente"

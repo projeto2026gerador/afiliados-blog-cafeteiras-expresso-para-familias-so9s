@@ -2,7 +2,7 @@
 title: "Iniciante em Cafeteiras Expresso para Famílias comparativos? Comece por Este Roteiro Simples"
 description: "Iniciante em Cafeteiras Expresso para Famílias comparativos? Comece por Este Roteiro Simples"
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-cafeteiras-expresso-para-familias-comparativos-comece-por-este-rote.jpg"
+heroImage: "https://images.pexels.com/photos/10078423/pexels-photo-10078423.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "café expresso"
   - "famílias"
