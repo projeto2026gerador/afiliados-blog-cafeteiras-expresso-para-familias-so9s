@@ -2,7 +2,7 @@
 title: "Prós e Contras de Cafeteiras Expresso para Famílias guia de compra: A Verdade Sem Enrolação"
 description: "Prós e Contras de Cafeteiras Expresso para Famílias guia de compra: A Verdade Sem Enrolação"
 pubDate: "2026-12-27"
-heroImage: "/images/pros-e-contras-de-cafeteiras-expresso-para-familias-guia-de-compra-a-verdade-sem.jpg"
+heroImage: "https://images.pexels.com/photos/19821120/pexels-photo-19821120.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira Expresso"
   - "Família"

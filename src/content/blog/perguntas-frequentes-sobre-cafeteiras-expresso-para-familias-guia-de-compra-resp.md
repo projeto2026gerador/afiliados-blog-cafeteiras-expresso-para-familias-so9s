@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Cafeteiras Expresso para Famílias guia de compra Respondidas por Especialistas"
 description: "Descubra as melhores cafeteiras expresso para famílias em nosso guia completo. Especialistas respondem às perguntas mais frequentes e oferecem dicas valiosas sobre escolha e compra."
 pubDate: "2026-12-27"
-heroImage: "/images/perguntas-frequentes-sobre-cafeteiras-expresso-para-familias-guia-de-compra-resp.jpg"
+heroImage: "https://images.pexels.com/photos/17818112/pexels-photo-17818112.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "compra inteligente"

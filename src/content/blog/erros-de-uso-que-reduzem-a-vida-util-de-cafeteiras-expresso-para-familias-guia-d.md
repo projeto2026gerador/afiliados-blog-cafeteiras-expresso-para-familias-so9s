@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Cafeteiras Expresso para Famílias guia de compra"
 description: "Erros de Uso que Reduzem a Vida Útil de Cafeteiras Expresso para Famílias guia de compra"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-cafeteiras-expresso-para-familias-guia-d.jpg"
+heroImage: "https://images.pexels.com/photos/13696018/pexels-photo-13696018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras expresso"
   - "manutenção de equipamentos domésticos"

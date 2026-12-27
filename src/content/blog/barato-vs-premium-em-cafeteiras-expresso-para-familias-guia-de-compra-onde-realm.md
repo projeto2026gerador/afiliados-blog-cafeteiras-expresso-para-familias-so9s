@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Cafeteiras Expresso para Famílias guia de compra: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Cafeteiras Expresso para Famílias guia de compra: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-27"
-heroImage: "/images/barato-vs-premium-em-cafeteiras-expresso-para-familias-guia-de-compra-onde-realm.jpg"
+heroImage: "https://images.pexels.com/photos/10078423/pexels-photo-10078423.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso para Famílias"
   - "Guia de Compra"

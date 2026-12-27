@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 12 Opções de Cafeteiras Expresso para Famílias guia de compra Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 12 Opções de Cafeteiras Expresso para Famílias guia de compra Que Valem Cada Centavo"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-custo-beneficio-12-opcoes-de-cafeteiras-expresso-para-familias-guia-de-c.jpg"
+heroImage: "https://images.pexels.com/photos/16019260/pexels-photo-16019260.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "compra inteligente"

@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Cafeteiras Expresso para Famílias guia de compra na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Cafeteiras Expresso para Famílias guia de compra na Prática — Veja o Veredito"
 pubDate: "2026-12-27"
-heroImage: "/images/review-completo-testamos-cafeteiras-expresso-para-familias-guia-de-compra-na-pra.jpg"
+heroImage: "https://images.pexels.com/photos/14537160/pexels-photo-14537160.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Máquina Café Família"

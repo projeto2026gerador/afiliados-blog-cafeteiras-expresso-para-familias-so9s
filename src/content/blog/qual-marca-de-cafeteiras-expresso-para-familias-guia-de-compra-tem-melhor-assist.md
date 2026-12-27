@@ -2,7 +2,7 @@
 title: "Qual Marca de Cafeteiras Expresso para Famílias guia de compra Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Cafeteiras Expresso para Famílias guia de compra Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-27"
-heroImage: "/images/qual-marca-de-cafeteiras-expresso-para-familias-guia-de-compra-tem-melhor-assist.jpg"
+heroImage: "https://images.pexels.com/photos/17462147/pexels-photo-17462147.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "qual"
   - "marca"

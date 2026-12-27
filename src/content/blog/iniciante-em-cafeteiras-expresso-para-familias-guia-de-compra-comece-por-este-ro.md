@@ -2,7 +2,7 @@
 title: "Iniciante em Cafeteiras Expresso para Famílias guia de compra? Comece por Este Roteiro Simples"
 description: "Iniciante em Cafeteiras Expresso para Famílias guia de compra? Comece por Este Roteiro Simples"
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-cafeteiras-expresso-para-familias-guia-de-compra-comece-por-este-ro.jpg"
+heroImage: "https://images.pexels.com/photos/9185277/pexels-photo-9185277.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso família"
   - "comprar cafeteira expresso"

@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Cafeteiras Expresso para Famílias guia de compra: O Que Ninguém Te Conta Antes da Compra"
 description: "Descubra o guia definitivo para escolher a melhor cafeteira expresso para sua família. Saiba tudo sobre prós e contras antes de comprar."
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-de-cafeteiras-expresso-para-familias-guia-de-compra-o-que-ningue.jpg"
+heroImage: "https://images.pexels.com/photos/27638168/pexels-photo-27638168.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "comprar cafeteira expresso"
