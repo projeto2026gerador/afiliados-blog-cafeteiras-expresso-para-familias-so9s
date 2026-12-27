@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Cafeteiras Expresso para Famílias como escolher: 12 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Cafeteiras Expresso para Famílias como escolher: 12 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-27"
-heroImage: "/images/cuidado-antes-de-comprar-cafeteiras-expresso-para-familias-como-escolher-12-erro.jpg"
+heroImage: "https://images.pexels.com/photos/14537160/pexels-photo-14537160.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "comprar cafeteira"

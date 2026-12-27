@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Cafeteiras Expresso para Famílias como escolher Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Cafeteiras Expresso para Famílias como escolher Respondidas por Especialistas"
 pubDate: "2026-12-27"
-heroImage: "/images/perguntas-frequentes-sobre-cafeteiras-expresso-para-familias-como-escolher-respo.jpg"
+heroImage: "https://images.pexels.com/photos/13789908/pexels-photo-13789908.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Café para Família"

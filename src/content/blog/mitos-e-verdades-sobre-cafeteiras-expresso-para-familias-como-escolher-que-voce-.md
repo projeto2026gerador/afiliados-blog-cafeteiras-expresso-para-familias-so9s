@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Cafeteiras Expresso para Famílias como escolher que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Cafeteiras Expresso para Famílias como escolher que Você Precisa Saber"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-cafeteiras-expresso-para-familias-como-escolher-que-voce-.jpg"
+heroImage: "https://images.pexels.com/photos/38264262/pexels-photo-38264262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso para família"
   - "comparativo de cafeteira expresso"

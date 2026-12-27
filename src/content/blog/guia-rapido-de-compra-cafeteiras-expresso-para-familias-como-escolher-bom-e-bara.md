@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Cafeteiras Expresso para Famílias como escolher Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Cafeteiras Expresso para Famílias como escolher Bom e Barato Existe?"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-rapido-de-compra-cafeteiras-expresso-para-familias-como-escolher-bom-e-bara.jpg"
+heroImage: "https://images.pexels.com/photos/13696013/pexels-photo-13696013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Família"

@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Cafeteiras Expresso para Famílias como escolher Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Cafeteiras Expresso para Famílias como escolher Depois de Poucos Meses?"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-tanta-gente-troca-de-cafeteiras-expresso-para-familias-como-escolher-dep.jpg"
+heroImage: "https://images.pexels.com/photos/30276385/pexels-photo-30276385.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafetera de Espresso"
   - "Trocar cafeteira expresso"

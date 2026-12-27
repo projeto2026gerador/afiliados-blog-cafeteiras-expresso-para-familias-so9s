@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Cafeteiras Expresso para Famílias como escolher"
 description: "Descubra como escolher a melhor cafeteira expresso para sua família entre as opções do mercado. Conheça os critérios práticos e evite erros comuns."
 pubDate: "2026-12-27"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-cafeteiras-expresso-para-familias-como-e.jpg"
+heroImage: "https://images.pexels.com/photos/5825390/pexels-photo-5825390.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras-expresso"
   - "comprando-cafeiteiras"

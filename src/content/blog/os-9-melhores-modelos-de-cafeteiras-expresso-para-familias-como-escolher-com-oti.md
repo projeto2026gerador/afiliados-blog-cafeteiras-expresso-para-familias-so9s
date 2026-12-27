@@ -2,7 +2,7 @@
 title: "Os 9 Melhores Modelos de Cafeteiras Expresso para Famílias como escolher com Ótimo Custo-Benefício"
 description: "Os 9 Melhores Modelos de Cafeteiras Expresso para Famílias como escolher com Ótimo Custo-Benefício"
 pubDate: "2026-12-27"
-heroImage: "/images/os-9-melhores-modelos-de-cafeteiras-expresso-para-familias-como-escolher-com-oti.jpg"
+heroImage: "https://images.pexels.com/photos/38600536/pexels-photo-38600536.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras expresso"
   - "escolha do produto"

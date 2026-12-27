@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Cafeteiras Expresso para Famílias como escolher Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Cafeteiras Expresso para Famílias como escolher Comum de um Profissional"
 pubDate: "2026-12-27"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-cafeteiras-expresso-para-familias-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/22873820/pexels-photo-22873820.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "máquinas domésticas"

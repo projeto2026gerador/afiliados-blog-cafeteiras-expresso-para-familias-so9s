@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Cafeteiras Expresso para Famílias como escolher Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Cafeteiras Expresso para Famílias como escolher Sem Depender de Vendedor"
 pubDate: "2026-12-27"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-cafeteiras-expresso-para-familias-como-esco.jpg"
+heroImage: "https://images.pexels.com/photos/7267384/pexels-photo-7267384.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteria Expresso"
   - "Escolha de Produtos"

@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Cafeteiras Expresso para Famílias como escolher Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Cafeteiras Expresso para Famílias como escolher Entrega Mais pelo Preço?"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-real-qual-cafeteiras-expresso-para-familias-como-escolher-entrega-ma.jpg"
+heroImage: "https://images.pexels.com/photos/22873807/pexels-photo-22873807.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "café espresso"
