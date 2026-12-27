@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Cafeteiras Expresso para Famílias dúvidas frequentes Bom e Barato Existe?"
 description: "Descubra o melhor modelo de cafeteira expresso para sua família. Este guia detalhado e prático ajuda a escolher entre opções econômicas e premium."
 pubDate: "2026-12-27"
-heroImage: "/images/guia-rapido-de-compra-cafeteiras-expresso-para-familias-duvidas-frequentes-bom-e.jpg"
+heroImage: "https://images.pexels.com/photos/14537160/pexels-photo-14537160.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "máquina de café para família"

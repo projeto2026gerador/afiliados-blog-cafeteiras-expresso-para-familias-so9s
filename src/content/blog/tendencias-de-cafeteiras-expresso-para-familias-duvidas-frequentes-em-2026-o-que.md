@@ -2,7 +2,7 @@
 title: "Tendências de Cafeteiras Expresso para Famílias dúvidas frequentes em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Cafeteiras Expresso para Famílias dúvidas frequentes em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-27"
-heroImage: "/images/tendencias-de-cafeteiras-expresso-para-familias-duvidas-frequentes-em-2026-o-que.jpg"
+heroImage: "https://images.pexels.com/photos/29887373/pexels-photo-29887373.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira expresso"
   - "famílias"

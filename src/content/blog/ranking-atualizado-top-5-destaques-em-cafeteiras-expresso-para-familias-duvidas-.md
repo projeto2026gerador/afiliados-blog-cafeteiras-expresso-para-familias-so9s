@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 5 Destaques em Cafeteiras Expresso para Famílias dúvidas frequentes"
 description: "Ranking Atualizado: Top 5 Destaques em Cafeteiras Expresso para Famílias dúvidas frequentes"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-5-destaques-em-cafeteiras-expresso-para-familias-duvidas-.jpg"
+heroImage: "https://images.pexels.com/photos/30276385/pexels-photo-30276385.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "família"

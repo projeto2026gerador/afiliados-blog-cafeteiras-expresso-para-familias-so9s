@@ -2,7 +2,7 @@
 title: "Prós e Contras de Cafeteiras Expresso para Famílias dúvidas frequentes: A Verdade Sem Enrolação"
 description: "Prós e Contras de Cafeteiras Expresso para Famílias dúvidas frequentes: A Verdade Sem Enrolação"
 pubDate: "2026-12-27"
-heroImage: "/images/pros-e-contras-de-cafeteiras-expresso-para-familias-duvidas-frequentes-a-verdade.jpg"
+heroImage: "https://images.pexels.com/photos/10078423/pexels-photo-10078423.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Escolhendo a Melhor Cafeteira"

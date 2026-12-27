@@ -2,7 +2,7 @@
 title: "Testei Cafeteiras Expresso para Famílias dúvidas frequentes por 30 Dias: O Que Realmente Importa"
 description: "Testei Cafeteiras Expresso para Famílias dúvidas frequentes por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-27"
-heroImage: "/images/testei-cafeteiras-expresso-para-familias-duvidas-frequentes-por-30-dias-o-que-re.jpg"
+heroImage: "https://images.pexels.com/photos/15007342/pexels-photo-15007342.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "compras inteligentes"

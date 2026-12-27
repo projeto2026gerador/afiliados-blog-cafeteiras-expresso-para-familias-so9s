@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Cafeteiras Expresso para Famílias dúvidas frequentes Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Cafeteiras Expresso para Famílias dúvidas frequentes Respondidas por Especialistas"
 pubDate: "2026-12-27"
-heroImage: "/images/perguntas-frequentes-sobre-cafeteiras-expresso-para-familias-duvidas-frequentes-.jpg"
+heroImage: "https://images.pexels.com/photos/6612608/pexels-photo-6612608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "perguntas"
   - "frequentes"

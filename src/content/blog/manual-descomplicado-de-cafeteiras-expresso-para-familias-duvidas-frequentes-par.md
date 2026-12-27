@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Cafeteiras Expresso para Famílias dúvidas frequentes para Quem Tem Pressa"
 description: "Manual Descomplicado de Cafeteiras Expresso para Famílias dúvidas frequentes para Quem Tem Pressa"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-descomplicado-de-cafeteiras-expresso-para-familias-duvidas-frequentes-par.jpg"
+heroImage: "https://images.pexels.com/photos/13735915/pexels-photo-13735915.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Café Matinal Família"
