@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Cafeteiras Expresso para Famílias vale a pena"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Cafeteiras Expresso para Famílias vale a pena"
 pubDate: "2026-12-27"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-cafeteiras-expresso-para-familias-vale-a.jpg"
+heroImage: "https://images.pexels.com/photos/36040629/pexels-photo-36040629.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "família"

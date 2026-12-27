@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Cafeteiras Expresso para Famílias vale a pena para Quem Tem Pressa"
 description: "Manual Descomplicado de Cafeteiras Expresso para Famílias vale a pena para Quem Tem Pressa"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-descomplicado-de-cafeteiras-expresso-para-familias-vale-a-pena-para-quem-.jpg"
+heroImage: "https://images.pexels.com/photos/17462147/pexels-photo-17462147.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Escolha de Produto"

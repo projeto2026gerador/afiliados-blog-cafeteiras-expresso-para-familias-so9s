@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Cafeteiras Expresso para Famílias vale a pena por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Cafeteiras Expresso para Famílias vale a pena por Muito Mais Tempo"
 pubDate: "2026-12-27"
-heroImage: "/images/dicas-praticas-para-aproveitar-cafeteiras-expresso-para-familias-vale-a-pena-por.jpg"
+heroImage: "https://images.pexels.com/photos/16729424/pexels-photo-16729424.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "café espresso para família"

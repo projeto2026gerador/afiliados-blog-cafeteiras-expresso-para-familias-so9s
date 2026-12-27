@@ -2,7 +2,7 @@
 title: "Quanto Custa Cafeteiras Expresso para Famílias vale a pena Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Cafeteiras Expresso para Famílias vale a pena Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-27"
-heroImage: "/images/quanto-custa-cafeteiras-expresso-para-familias-vale-a-pena-hoje-e-onde-encontrar.jpg"
+heroImage: "https://images.pexels.com/photos/14537160/pexels-photo-14537160.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Família"

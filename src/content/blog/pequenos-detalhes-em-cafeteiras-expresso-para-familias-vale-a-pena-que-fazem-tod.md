@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Cafeteiras Expresso para Famílias vale a pena Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Cafeteiras Expresso para Famílias vale a pena Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-27"
-heroImage: "/images/pequenos-detalhes-em-cafeteiras-expresso-para-familias-vale-a-pena-que-fazem-tod.jpg"
+heroImage: "https://images.pexels.com/photos/30772802/pexels-photo-30772802.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Família"

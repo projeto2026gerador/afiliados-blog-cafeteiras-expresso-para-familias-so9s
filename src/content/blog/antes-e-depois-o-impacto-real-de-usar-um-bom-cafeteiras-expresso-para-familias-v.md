@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Cafeteiras Expresso para Famílias vale a pena"
 description: "Descubra como uma cafeteira expresso transforma sua rotina matinal e impacta positivamente a vida em família. Leia o artigo completo!"
 pubDate: "2026-12-27"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-cafeteiras-expresso-para-familias-v.jpg"
+heroImage: "https://images.pexels.com/photos/36983004/pexels-photo-36983004.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira Expresso"
   - "Maquina de Cafe Espresso"

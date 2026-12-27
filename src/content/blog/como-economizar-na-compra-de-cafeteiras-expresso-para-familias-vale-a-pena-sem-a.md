@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Cafeteiras Expresso para Famílias vale a pena Sem Abrir Mão da Qualidade"
 description: "Descubra as melhores cafeteiras expresso para famílias com orçamento limitado. Economize sem comprometer a qualidade e aprenda como escolher o modelo ideal."
 pubDate: "2026-12-27"
-heroImage: "/images/como-economizar-na-compra-de-cafeteiras-expresso-para-familias-vale-a-pena-sem-a.jpg"
+heroImage: "https://images.pexels.com/photos/40749967/pexels-photo-40749967.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "compra econômica"

@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Cafeteiras Expresso para Famílias vale a pena: 8 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Cafeteiras Expresso para Famílias vale a pena: 8 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-27"
-heroImage: "/images/cuidado-antes-de-comprar-cafeteiras-expresso-para-familias-vale-a-pena-8-erros-q.jpg"
+heroImage: "https://images.pexels.com/photos/5825390/pexels-photo-5825390.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira Expresso"
   - "Escolha Família"

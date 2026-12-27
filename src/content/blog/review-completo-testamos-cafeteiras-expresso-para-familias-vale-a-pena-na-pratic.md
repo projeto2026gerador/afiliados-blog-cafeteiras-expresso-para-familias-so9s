@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Cafeteiras Expresso para Famílias vale a pena na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Cafeteiras Expresso para Famílias vale a pena na Prática — Veja o Veredito"
 pubDate: "2026-12-27"
-heroImage: "/images/review-completo-testamos-cafeteiras-expresso-para-familias-vale-a-pena-na-pratic.jpg"
+heroImage: "https://images.pexels.com/photos/13696013/pexels-photo-13696013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "comprar cafeteira expresso"

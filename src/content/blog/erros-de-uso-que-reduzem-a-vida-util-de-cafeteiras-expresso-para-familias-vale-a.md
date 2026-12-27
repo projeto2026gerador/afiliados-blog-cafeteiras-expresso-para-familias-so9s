@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Cafeteiras Expresso para Famílias vale a pena"
 description: "Erros de Uso que Reduzem a Vida Útil de Cafeteiras Expresso para Famílias vale a pena"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-cafeteiras-expresso-para-familias-vale-a.jpg"
+heroImage: "https://images.pexels.com/photos/13696013/pexels-photo-13696013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "dicas para café"

@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Cafeteiras Expresso para Famílias vale a pena em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Cafeteiras Expresso para Famílias vale a pena em 2026? Análise Sincera"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-a-pena-comprar-cafeteiras-expresso-para-familias-vale-a-pena-em-2026-analis.jpg"
+heroImage: "https://images.pexels.com/photos/6533958/pexels-photo-6533958.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras-expresso-familia-2026"
   - "beneficios-cafeteira-expresso"

@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Cafeteiras Expresso para Famílias vale a pena Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Cafeteiras Expresso para Famílias vale a pena Entrega Mais pelo Preço?"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-real-qual-cafeteiras-expresso-para-familias-vale-a-pena-entrega-mais.jpg"
+heroImage: "https://images.pexels.com/photos/36040629/pexels-photo-36040629.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "comparativo"
   - "real"

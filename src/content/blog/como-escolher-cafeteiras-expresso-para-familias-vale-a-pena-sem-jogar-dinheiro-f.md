@@ -2,7 +2,7 @@
 title: "Como Escolher Cafeteiras Expresso para Famílias vale a pena Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Cafeteiras Expresso para Famílias vale a pena Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-27"
-heroImage: "/images/como-escolher-cafeteiras-expresso-para-familias-vale-a-pena-sem-jogar-dinheiro-f.jpg"
+heroImage: "https://images.pexels.com/photos/41458836/pexels-photo-41458836.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "escolha ideal"

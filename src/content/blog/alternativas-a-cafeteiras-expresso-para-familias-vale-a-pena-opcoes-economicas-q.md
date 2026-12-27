@@ -2,7 +2,7 @@
 title: "Alternativas a Cafeteiras Expresso para Famílias vale a pena: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Cafeteiras Expresso para Famílias vale a pena: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-27"
-heroImage: "/images/alternativas-a-cafeteiras-expresso-para-familias-vale-a-pena-opcoes-economicas-q.jpg"
+heroImage: "https://images.pexels.com/photos/37621343/pexels-photo-37621343.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Econômicas"
   - "Alternativas à Cafeteira Espresso Tradicional"
