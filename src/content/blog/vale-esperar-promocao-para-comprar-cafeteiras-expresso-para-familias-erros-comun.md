@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Cafeteiras Expresso para Famílias erros comuns em 2026?"
 description: "Vale Esperar Promoção para Comprar Cafeteiras Expresso para Famílias erros comuns em 2026?"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-esperar-promocao-para-comprar-cafeteiras-expresso-para-familias-erros-comun.jpg"
+heroImage: "https://images.pexels.com/photos/302894/pexels-photo-302894.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafetera Expresso"
   - "Família"

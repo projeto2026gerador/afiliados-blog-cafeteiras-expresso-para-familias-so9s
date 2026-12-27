@@ -2,7 +2,7 @@
 title: "Testei Cafeteiras Expresso para Famílias erros comuns por 30 Dias: O Que Realmente Importa"
 description: "Testei Cafeteiras Expresso para Famílias erros comuns por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-27"
-heroImage: "/images/testei-cafeteiras-expresso-para-familias-erros-comuns-por-30-dias-o-que-realment.jpg"
+heroImage: "https://images.pexels.com/photos/5825390/pexels-photo-5825390.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Delonghi EC155"

@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Cafeteiras Expresso para Famílias erros comuns Sem Confusão"
 description: "Como Comparar Especificações de Cafeteiras Expresso para Famílias erros comuns Sem Confusão"
 pubDate: "2026-12-27"
-heroImage: "/images/como-comparar-especificacoes-de-cafeteiras-expresso-para-familias-erros-comuns-s.jpg"
+heroImage: "https://images.pexels.com/photos/19821120/pexels-photo-19821120.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "comprar cafeteira para casa"

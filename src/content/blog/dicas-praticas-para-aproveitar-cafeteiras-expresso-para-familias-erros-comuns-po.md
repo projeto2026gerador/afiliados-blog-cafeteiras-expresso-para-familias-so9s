@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Cafeteiras Expresso para Famílias erros comuns por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Cafeteiras Expresso para Famílias erros comuns por Muito Mais Tempo"
 pubDate: "2026-12-27"
-heroImage: "/images/dicas-praticas-para-aproveitar-cafeteiras-expresso-para-familias-erros-comuns-po.jpg"
+heroImage: "https://images.pexels.com/photos/6612591/pexels-photo-6612591.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira-expresso-familia"
   - "dicas-cafeteria"

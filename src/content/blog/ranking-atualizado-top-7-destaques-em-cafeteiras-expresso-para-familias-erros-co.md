@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 7 Destaques em Cafeteiras Expresso para Famílias erros comuns"
 description: "Ranking Atualizado: Top 7 Destaques em Cafeteiras Expresso para Famílias erros comuns"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-7-destaques-em-cafeteiras-expresso-para-familias-erros-co.jpg"
+heroImage: "https://images.pexels.com/photos/10433612/pexels-photo-10433612.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "café para a família"

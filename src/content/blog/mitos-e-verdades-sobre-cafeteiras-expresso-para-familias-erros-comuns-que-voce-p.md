@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Cafeteiras Expresso para Famílias erros comuns que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Cafeteiras Expresso para Famílias erros comuns que Você Precisa Saber"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-cafeteiras-expresso-para-familias-erros-comuns-que-voce-p.jpg"
+heroImage: "https://images.pexels.com/photos/30912132/pexels-photo-30912132.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira Expresso"
   - "Dicas para Comprar"

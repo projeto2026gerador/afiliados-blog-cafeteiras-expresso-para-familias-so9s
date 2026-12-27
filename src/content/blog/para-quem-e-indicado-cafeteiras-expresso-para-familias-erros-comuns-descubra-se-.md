@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Cafeteiras Expresso para Famílias erros comuns? Descubra se Serve para Você"
 description: "Para Quem É Indicado Cafeteiras Expresso para Famílias erros comuns? Descubra se Serve para Você"
 pubDate: "2026-12-27"
-heroImage: "/images/para-quem-e-indicado-cafeteiras-expresso-para-familias-erros-comuns-descubra-se-.jpg"
+heroImage: "https://images.pexels.com/photos/30298107/pexels-photo-30298107.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "máquina de café para família"

@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Cafeteiras Expresso para Famílias erros comuns Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Cafeteiras Expresso para Famílias erros comuns Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-27"
-heroImage: "/images/pequenos-detalhes-em-cafeteiras-expresso-para-familias-erros-comuns-que-fazem-to.jpg"
+heroImage: "https://images.pexels.com/photos/10433613/pexels-photo-10433613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Escolher Cafeteira Família"

@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual Cafeteiras Expresso para Famílias erros comuns Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual Cafeteiras Expresso para Famílias erros comuns Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-27"
-heroImage: "/images/veredito-final-qual-cafeteiras-expresso-para-familias-erros-comuns-vale-mais-a-p.jpg"
+heroImage: "https://images.pexels.com/photos/17462147/pexels-photo-17462147.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "comprar cafeteira expresso"

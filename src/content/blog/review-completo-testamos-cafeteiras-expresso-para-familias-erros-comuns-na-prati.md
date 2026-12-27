@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Cafeteiras Expresso para Famílias erros comuns na Prática — Veja o Veredito"
 description: "Descubra as melhores cafeteiras expresso para famílias no mercado e evite os erros comuns na escolha. Leia nossa análise detalhada."
 pubDate: "2026-12-27"
-heroImage: "/images/review-completo-testamos-cafeteiras-expresso-para-familias-erros-comuns-na-prati.jpg"
+heroImage: "https://images.pexels.com/photos/17462147/pexels-photo-17462147.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Para Família"
   - "Comparação De Produtos"

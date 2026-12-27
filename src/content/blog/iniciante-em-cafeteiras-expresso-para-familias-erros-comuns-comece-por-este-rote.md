@@ -2,7 +2,7 @@
 title: "Iniciante em Cafeteiras Expresso para Famílias erros comuns? Comece por Este Roteiro Simples"
 description: "Iniciante em Cafeteiras Expresso para Famílias erros comuns? Comece por Este Roteiro Simples"
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-cafeteiras-expresso-para-familias-erros-comuns-comece-por-este-rote.jpg"
+heroImage: "https://images.pexels.com/photos/4746551/pexels-photo-4746551.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "compra inteligente"

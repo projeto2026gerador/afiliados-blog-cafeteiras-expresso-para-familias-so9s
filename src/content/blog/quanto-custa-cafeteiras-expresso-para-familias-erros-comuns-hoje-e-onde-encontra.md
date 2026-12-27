@@ -2,7 +2,7 @@
 title: "Quanto Custa Cafeteiras Expresso para Famílias erros comuns Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Cafeteiras Expresso para Famílias erros comuns Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-27"
-heroImage: "/images/quanto-custa-cafeteiras-expresso-para-familias-erros-comuns-hoje-e-onde-encontra.jpg"
+heroImage: "https://images.pexels.com/photos/14537160/pexels-photo-14537160.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "quanto"
   - "custa"
