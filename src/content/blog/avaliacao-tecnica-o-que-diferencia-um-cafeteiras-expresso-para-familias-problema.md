@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Cafeteiras Expresso para Famílias problemas e soluções Comum de um Profissional"
 description: "Descubra as diferenças entre cafeteiras expresso para família comum e profissionais. Aprenda critérios de escolha, prós e contras reais."
 pubDate: "2026-12-27"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-cafeteiras-expresso-para-familias-problema.jpg"
+heroImage: "https://images.pexels.com/photos/31777077/pexels-photo-31777077.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "máquina espresso profissional"

@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Cafeteiras Expresso para Famílias problemas e soluções Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Cafeteiras Expresso para Famílias problemas e soluções Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-27"
-heroImage: "/images/pequenos-detalhes-em-cafeteiras-expresso-para-familias-problemas-e-solucoes-que-.jpg"
+heroImage: "https://images.pexels.com/photos/33389271/pexels-photo-33389271.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "família"

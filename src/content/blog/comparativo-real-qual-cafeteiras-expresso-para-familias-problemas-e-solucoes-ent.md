@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Cafeteiras Expresso para Famílias problemas e soluções Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Cafeteiras Expresso para Famílias problemas e soluções Entrega Mais pelo Preço?"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-real-qual-cafeteiras-expresso-para-familias-problemas-e-solucoes-ent.jpg"
+heroImage: "https://images.pexels.com/photos/13696013/pexels-photo-13696013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "família"

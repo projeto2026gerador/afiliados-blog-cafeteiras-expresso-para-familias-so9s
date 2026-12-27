@@ -2,7 +2,7 @@
 title: "Qual Marca de Cafeteiras Expresso para Famílias problemas e soluções Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Cafeteiras Expresso para Famílias problemas e soluções Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-27"
-heroImage: "/images/qual-marca-de-cafeteiras-expresso-para-familias-problemas-e-solucoes-tem-melhor-.jpg"
+heroImage: "https://images.pexels.com/photos/18071825/pexels-photo-18071825.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "assistência técnica"

@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 5 Opções de Cafeteiras Expresso para Famílias problemas e soluções Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 5 Opções de Cafeteiras Expresso para Famílias problemas e soluções Que Valem Cada Centavo"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-custo-beneficio-5-opcoes-de-cafeteiras-expresso-para-familias-problemas-.jpg"
+heroImage: "https://images.pexels.com/photos/5825390/pexels-photo-5825390.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "DeLonghi EC150.MB"

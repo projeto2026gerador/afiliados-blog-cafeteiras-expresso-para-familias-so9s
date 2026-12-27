@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Cafeteiras Expresso para Famílias problemas e soluções por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Cafeteiras Expresso para Famílias problemas e soluções por Muito Mais Tempo"
 pubDate: "2026-12-27"
-heroImage: "/images/dicas-praticas-para-aproveitar-cafeteiras-expresso-para-familias-problemas-e-sol.jpg"
+heroImage: "https://images.pexels.com/photos/12090811/pexels-photo-12090811.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Dicas Para Comprar Cafeteira"

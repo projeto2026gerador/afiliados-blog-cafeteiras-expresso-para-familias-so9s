@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 6 Destaques em Cafeteiras Expresso para Famílias problemas e soluções"
 description: "Ranking Atualizado: Top 6 Destaques em Cafeteiras Expresso para Famílias problemas e soluções"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-6-destaques-em-cafeteiras-expresso-para-familias-problema.jpg"
+heroImage: "https://images.pexels.com/photos/17462147/pexels-photo-17462147.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteria Expresso"
   - "Café Matinal"

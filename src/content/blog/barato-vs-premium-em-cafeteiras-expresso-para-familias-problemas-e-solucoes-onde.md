@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Cafeteiras Expresso para Famílias problemas e soluções: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Cafeteiras Expresso para Famílias problemas e soluções: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-27"
-heroImage: "/images/barato-vs-premium-em-cafeteiras-expresso-para-familias-problemas-e-solucoes-onde.jpg"
+heroImage: "https://images.pexels.com/photos/13504481/pexels-photo-13504481.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barato"
   - "premium"

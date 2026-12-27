@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Cafeteiras Expresso para Famílias problemas e soluções Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Cafeteiras Expresso para Famílias problemas e soluções Depois de Poucos Meses?"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-tanta-gente-troca-de-cafeteiras-expresso-para-familias-problemas-e-soluc.jpg"
+heroImage: "https://images.pexels.com/photos/38600536/pexels-photo-38600536.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Trocar Cafeteira"

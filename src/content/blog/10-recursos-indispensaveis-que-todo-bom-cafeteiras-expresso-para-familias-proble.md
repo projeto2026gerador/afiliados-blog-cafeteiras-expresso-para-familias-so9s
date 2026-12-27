@@ -2,7 +2,7 @@
 title: "10 Recursos Indispensáveis que Todo Bom Cafeteiras Expresso para Famílias problemas e soluções Precisa Ter"
 description: "Descubra os 10 recursos essenciais que toda cafeteira expresso para famílias deve ter. Aprenda a fazer escolhas informadas e encontre o modelo perfeito."
 pubDate: "2026-12-27"
-heroImage: "/images/10-recursos-indispensaveis-que-todo-bom-cafeteiras-expresso-para-familias-proble.jpg"
+heroImage: "https://images.pexels.com/photos/41303063/pexels-photo-41303063.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Familiares"
   - "Recursos Indispensáveis"

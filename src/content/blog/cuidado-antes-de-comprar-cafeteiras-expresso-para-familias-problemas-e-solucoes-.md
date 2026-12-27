@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Cafeteiras Expresso para Famílias problemas e soluções: 3 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Cafeteiras Expresso para Famílias problemas e soluções: 3 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-27"
-heroImage: "/images/cuidado-antes-de-comprar-cafeteiras-expresso-para-familias-problemas-e-solucoes-.jpg"
+heroImage: "https://images.pexels.com/photos/28908108/pexels-photo-28908108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidado"
   - "antes"

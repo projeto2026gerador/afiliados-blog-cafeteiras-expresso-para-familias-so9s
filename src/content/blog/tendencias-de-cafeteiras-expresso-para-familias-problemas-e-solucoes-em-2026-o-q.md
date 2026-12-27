@@ -2,7 +2,7 @@
 title: "Tendências de Cafeteiras Expresso para Famílias problemas e soluções em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Cafeteiras Expresso para Famílias problemas e soluções em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-27"
-heroImage: "/images/tendencias-de-cafeteiras-expresso-para-familias-problemas-e-solucoes-em-2026-o-q.jpg"
+heroImage: "https://images.pexels.com/photos/28908108/pexels-photo-28908108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "família brasileira"

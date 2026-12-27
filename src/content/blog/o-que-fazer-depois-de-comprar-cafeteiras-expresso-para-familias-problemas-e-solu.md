@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Cafeteiras Expresso para Famílias problemas e soluções: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Cafeteiras Expresso para Famílias problemas e soluções: Primeiros Ajustes"
 pubDate: "2026-12-27"
-heroImage: "/images/o-que-fazer-depois-de-comprar-cafeteiras-expresso-para-familias-problemas-e-solu.jpg"
+heroImage: "https://images.pexels.com/photos/15326724/pexels-photo-15326724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "máquina de café"
