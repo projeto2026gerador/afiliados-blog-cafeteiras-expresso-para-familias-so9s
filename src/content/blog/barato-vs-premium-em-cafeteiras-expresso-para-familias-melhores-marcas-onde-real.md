@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Cafeteiras Expresso para Famílias melhores marcas: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Cafeteiras Expresso para Famílias melhores marcas: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-27"
-heroImage: "/images/barato-vs-premium-em-cafeteiras-expresso-para-familias-melhores-marcas-onde-real.jpg"
+heroImage: "https://images.pexels.com/photos/16615304/pexels-photo-16615304.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barato"
   - "premium"

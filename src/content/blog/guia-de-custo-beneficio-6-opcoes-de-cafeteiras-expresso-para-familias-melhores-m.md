@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 6 Opções de Cafeteiras Expresso para Famílias melhores marcas Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 6 Opções de Cafeteiras Expresso para Famílias melhores marcas Que Valem Cada Centavo"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-custo-beneficio-6-opcoes-de-cafeteiras-expresso-para-familias-melhores-m.jpg"
+heroImage: "https://images.pexels.com/photos/17462147/pexels-photo-17462147.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "breville barista"

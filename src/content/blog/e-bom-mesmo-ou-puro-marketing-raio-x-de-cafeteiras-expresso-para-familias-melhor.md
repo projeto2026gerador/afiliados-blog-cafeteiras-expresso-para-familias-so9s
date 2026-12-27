@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Cafeteiras Expresso para Famílias melhores marcas"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Cafeteiras Expresso para Famílias melhores marcas"
 pubDate: "2026-12-27"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-cafeteiras-expresso-para-familias-melhor.jpg"
+heroImage: "https://images.pexels.com/photos/14537160/pexels-photo-14537160.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras expresso"
   - "família"

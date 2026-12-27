@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Cafeteiras Expresso para Famílias melhores marcas Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Cafeteiras Expresso para Famílias melhores marcas Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-27"
-heroImage: "/images/pequenos-detalhes-em-cafeteiras-expresso-para-familias-melhores-marcas-que-fazem.jpg"
+heroImage: "https://images.pexels.com/photos/6205782/pexels-photo-6205782.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "marcas de cafetera"

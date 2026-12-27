@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Cafeteiras Expresso para Famílias melhores marcas Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Cafeteiras Expresso para Famílias melhores marcas Entrega Mais pelo Preço?"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-real-qual-cafeteiras-expresso-para-familias-melhores-marcas-entrega-.jpg"
+heroImage: "https://images.pexels.com/photos/14537160/pexels-photo-14537160.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "café"
   - "cafeteiras expresso"

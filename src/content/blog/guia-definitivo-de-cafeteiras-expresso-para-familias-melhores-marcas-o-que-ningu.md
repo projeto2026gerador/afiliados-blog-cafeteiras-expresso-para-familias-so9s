@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Cafeteiras Expresso para Famílias melhores marcas: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Cafeteiras Expresso para Famílias melhores marcas: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-de-cafeteiras-expresso-para-familias-melhores-marcas-o-que-ningu.jpg"
+heroImage: "https://images.pexels.com/photos/17462147/pexels-photo-17462147.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Família"

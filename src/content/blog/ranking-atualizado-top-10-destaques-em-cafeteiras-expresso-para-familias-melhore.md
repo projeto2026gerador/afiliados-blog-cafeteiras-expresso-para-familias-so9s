@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 10 Destaques em Cafeteiras Expresso para Famílias melhores marcas"
 description: "Ranking Atualizado: Top 10 Destaques em Cafeteiras Expresso para Famílias melhores marcas"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-10-destaques-em-cafeteiras-expresso-para-familias-melhore.jpg"
+heroImage: "https://images.pexels.com/photos/30276385/pexels-photo-30276385.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ranking"
   - "atualizado"

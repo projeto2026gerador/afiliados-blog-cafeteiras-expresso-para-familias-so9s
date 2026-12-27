@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Cafeteiras Expresso para Famílias melhores marcas Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Cafeteiras Expresso para Famílias melhores marcas Respondidas por Especialistas"
 pubDate: "2026-12-27"
-heroImage: "/images/perguntas-frequentes-sobre-cafeteiras-expresso-para-familias-melhores-marcas-res.jpg"
+heroImage: "https://images.pexels.com/photos/16850662/pexels-photo-16850662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras"
   - "Expresso"

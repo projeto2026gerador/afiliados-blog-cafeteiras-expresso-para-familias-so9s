@@ -2,7 +2,7 @@
 title: "Iniciante em Cafeteiras Expresso para Famílias melhores marcas? Comece por Este Roteiro Simples"
 description: "Iniciante em Cafeteiras Expresso para Famílias melhores marcas? Comece por Este Roteiro Simples"
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-cafeteiras-expresso-para-familias-melhores-marcas-comece-por-este-r.jpg"
+heroImage: "https://images.pexels.com/photos/9615584/pexels-photo-9615584.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Família"

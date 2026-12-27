@@ -2,7 +2,7 @@
 title: "Como Escolher Cafeteiras Expresso para Famílias melhores marcas Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Cafeteiras Expresso para Famílias melhores marcas Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-27"
-heroImage: "/images/como-escolher-cafeteiras-expresso-para-familias-melhores-marcas-sem-jogar-dinhei.jpg"
+heroImage: "https://images.pexels.com/photos/37338085/pexels-photo-37338085.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "como"
   - "escolher"
